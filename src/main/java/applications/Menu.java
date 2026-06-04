@@ -2,15 +2,13 @@ package applications;
 
 import entities.Clinica;
 import entities.Medico;
-import entities.Paciente;
+import entities.enums.Verificacao;
 
 import java.util.Scanner;
 
 public class Menu {
     Scanner sc = new Scanner(System.in);
     Clinica clinica = new Clinica();
-    //Paciente paciente= new Paciente();
-    //Medico medico= new Medico();
 
     // Menu para iniciar login ou sair do sistema
     public void menuInicial() {
@@ -49,10 +47,11 @@ public class Menu {
         String sobrenomes= sc.nextLine();
 
         if (!clinica.verificarCadastro(cpf, nome, sobrenomes)) {
-            System.out.println("Paciente não cadastrado!");
+            System.out.println(Verificacao.PACIENTE_NAO_ENCONTRADO);
             return;
         }
 
+        System.out.println(Verificacao.PACIENTE_ENCONTRADO);
         menuMarcacao();
     }
 
@@ -62,7 +61,7 @@ public class Menu {
         String especialidade= sc.nextLine();
 
         if (!clinica.verificarEspecialidade(especialidade)) {
-            System.out.println("Não possuímos médicos com esta especialidade, tente novamente!");
+            System.out.println(Verificacao.MEDICO_NAO_ENCONTRADO);
             return;
         }
 

@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>br.com.senaimg</groupId>
-    <artifactId>Agendamento_Medico_Getters_Setters_Construtores</artifactId>
+    <artifactId>Agendamento_Medico_Enum</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>

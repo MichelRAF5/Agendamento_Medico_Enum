@@ -1,5 +1,7 @@
 package entities;
 
+import entities.enums.Verificacao;
+
 public class Medico {
     public String nomeMedico;
     public String especialidadeMedico;
@@ -45,7 +47,7 @@ public class Medico {
             disponibilidadeMedico[indiceHorario]= false;
             return String.format(
                     "========================================="+
-                            "\nConsulta agendada:"+
+                            "\n" + Verificacao.CONSULTA_AGENDADA +
                             "\nNome do profissional: "+nomeMedico+
                             "\nEspecialidade: "+especialidadeMedico+
                             "\nHorário: "+horarioMedico[indiceHorario]
